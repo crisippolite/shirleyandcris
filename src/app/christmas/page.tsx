@@ -37,7 +37,10 @@ export default function ChristmasPage() {
           ))}
         </nav>
       </header>
-      <ChristmasBook />
+      <ChristmasBook film={{
+        src: "/media/video/our-christmas-tree-2026.mp4",
+        poster: "/media/video/our-christmas-tree-2026-poster.jpg",
+      }} />
       <footer className={styles.footer}>
         <Link href="/ten-years">← Ten Years</Link>
         <span>Shirley + Cris <i>♡</i></span>

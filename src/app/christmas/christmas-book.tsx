@@ -181,9 +181,12 @@ export default function ChristmasBook({ film }: { film?: OrnamentFilm }) {
               Shirley, I love how I can tell which Christmas it was by the living room,
               the stockings, and who’s curled up under the tree.
             </p>
-            <a className={styles.start} href={film ? "#ornaments" : `#year-${firstYear}`}>
-              {film ? "Watch our tree film" : `Start in ${firstYear}`} <span aria-hidden="true">↓</span>
-            </a>
+            <div className={styles.coverLinks}>
+              <a className={styles.start} href={`#year-${firstYear}`}>
+                Start in {firstYear} <span aria-hidden="true">↓</span>
+              </a>
+              {film && <a href="#ornaments" className={styles.watch}>Watch our tree film <span aria-hidden="true">↓</span></a>}
+            </div>
           </div>
           <div className={styles.collage}>
             {print(coverPortrait, styles.portrait)}
@@ -210,14 +213,21 @@ export default function ChristmasBook({ film }: { film?: OrnamentFilm }) {
             ))}
             {year === 2026 && film && (
               <section id="ornaments" className={styles.film} aria-labelledby="ornaments-title">
-                <h3 id="ornaments-title">The stories on our tree</h3>
+                <div className={styles.filmNote}>
+                  <p className={styles.eyebrow}>Our Christmas Tree &nbsp; · &nbsp; 3:39</p>
+                  <h3 id="ornaments-title">The stories on our tree</h3>
+                  <p className={styles.dedication}>
+                    That sunny lawn in Peru, Lambeau asleep under the branches,
+                    you and me in Charleston. Somehow it all fits on one tree.
+                  </p>
+                </div>
                 <div className={styles.filmFrame}>
                   <span className={styles.tape} aria-hidden="true" />
                   <video controls playsInline preload="metadata" poster={film.poster} aria-labelledby="ornaments-title">
                     <source src={film.src} type="video/mp4" />
                   </video>
                 </div>
-                <a href={film.src}>Open the film ↗</a>
+                <a href={film.src} target="_blank" rel="noreferrer">Open the film in a new tab ↗</a>
               </section>
             )}
           </section>
