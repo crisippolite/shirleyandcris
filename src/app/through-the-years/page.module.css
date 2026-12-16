@@ -15,8 +15,8 @@
 .brand span,.brand strong,.brand small { display: block; }
 .brand strong { font-family: var(--font-editorial),serif; font-size: 1.18rem; font-weight: 600; }
 .brand small { margin-top: 2px; color: var(--red-deep); font-family: var(--font-journal),cursive; font-size: 1.02rem; }
-.nav { display: flex; align-items: center; gap: clamp(12px,2.4vw,30px); }
-.nav a { position: relative; padding: 9px 0; color: rgba(24,19,19,.72); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+.nav { display: flex; min-width: 0; align-items: center; gap: clamp(12px,1.8vw,22px); }
+.nav a { position: relative; padding: 9px 0; color: rgba(24,19,19,.72); font-size: .72rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; white-space: nowrap; }
 .nav a::after { position: absolute; right: 0; bottom: 3px; left: 0; height: 2px; background: var(--red); content: ""; opacity: 0; }
 .nav a:hover::after,.nav a[aria-current="page"]::after { opacity: 1; }
 
@@ -52,17 +52,17 @@
 .yearRule > span { display: flex; align-items: center; justify-content: space-between; width: min(230px,55%); border-top: 2px solid var(--ink); }
 .yearRule i { width: 7px; height: 7px; margin-top: -4px; background: var(--paper); border: 2px solid var(--ink); border-radius: 50%; }
 .yearRule i:first-child,.yearRule i:last-child { background: var(--red); border-color: var(--red); }
-.heroAlbum { position: relative; min-height: 630px; }
+.heroAlbum { position: relative; min-height: 780px; }
 .heroEarly { top: 65px; left: 0; width: 53%; height: 465px; transform: rotate(-4deg); }
 .heroEarly .photoWindow img { object-position: center 35%; }
 .heroNow { top: 0; right: -4%; z-index: 5; width: 57%; height: 550px; transform: rotate(3deg); }
 .heroNow .photoWindow img { object-position: 32% center; }
-.firstDateStamp { position: absolute; bottom: 12px; left: 33%; z-index: 9; width: 113px; padding: 10px; color: #fff; background: var(--red); border: 3px solid #fff; box-shadow: 4px 5px 0 var(--ink); text-align: center; transform: rotate(-5deg); }
+.firstDateStamp { position: absolute; bottom: 24px; left: 0; z-index: 9; width: 113px; padding: 10px; color: #fff; background: var(--red); border: 3px solid #fff; box-shadow: 4px 5px 0 var(--ink); text-align: center; transform: rotate(-5deg); }
 .firstDateStamp span,.firstDateStamp strong,.firstDateStamp small { display: block; }
 .firstDateStamp span,.firstDateStamp small { font-size: .58rem; font-weight: 900; letter-spacing: .15em; }
 .firstDateStamp strong { font-family: var(--font-editorial),serif; font-size: 3.8rem; line-height: 1; }
-.heroDoodle { position: absolute; right: clamp(145px,22%,200px); bottom: 14px; color: var(--red-deep); font-family: var(--font-journal),cursive; font-size: 1.5rem; transform: rotate(-4deg); }
-.heroLamby { right: -30px; bottom: 15px; width: 155px; transform: rotate(6deg); }
+.heroDoodle { position: absolute; left: 137px; bottom: 55px; color: var(--red-deep); font-family: var(--font-journal),cursive; font-size: 1.5rem; transform: rotate(-4deg); }
+.heroLamby { right: 0; bottom: 30px; width: 140px; transform: rotate(6deg); }
 
 .calendarIntro { position: relative; display: grid; grid-template-columns: .9fr 1.1fr; gap: 70px; align-items: center; padding: 110px clamp(40px,8vw,105px); background: #fffdf8; }
 .calendarTab { position: absolute; top: 0; left: 5%; padding: 9px 16px; color: #fff; background: var(--red); font-size: .62rem; font-weight: 900; letter-spacing: .13em; transform: translateY(-50%) rotate(-1deg); }
@@ -104,7 +104,7 @@
 .filmStrip span { flex: 1; background: #fff; }
 
 .eraHome { display: grid; grid-template-columns: 1.35fr .65fr; gap: 65px; align-items: center; padding: 125px clamp(35px,7vw,88px) 110px; background: linear-gradient(90deg,transparent 47px,rgba(201,31,44,.1) 48px,transparent 49px),repeating-linear-gradient(0deg,transparent 0 31px,rgba(24,19,19,.045) 32px),var(--paper-deep); }
-.homeCollage { position: relative; min-height: 690px; }
+.homeCollage { position: relative; min-height: 875px; }
 .homeOne { top: 45px; left: 0; width: 40%; height: 345px; transform: rotate(-3deg); }
 .homeTwo { top: 0; right: 0; width: 59%; height: 430px; transform: rotate(3deg); }
 .homeTwo .photoWindow img { object-position: center; }
@@ -134,7 +134,7 @@
 .memoryRibbon i { color: var(--red); font-family: var(--font-journal),cursive; font-size: 1.35rem; font-style: normal; }
 
 .eraAdventure { display: grid; grid-template-columns: 1.35fr .65fr; gap: 65px; align-items: center; min-height: 980px; padding: 130px clamp(35px,7vw,88px) 120px; background: #fffdf8; }
-.adventureCollage { position: relative; min-height: 820px; }
+.adventureCollage { position: relative; min-height: 855px; }
 .adventureOne { top: 15px; left: 0; width: 59%; height: 430px; transform: rotate(-3deg); }
 .adventureTwo { top: 0; right: 0; width: 43%; height: 390px; transform: rotate(4deg); }
 .adventureThree { bottom: 0; left: 0; z-index: 5; width: 59%; height: 365px; transform: rotate(3deg); }
@@ -142,13 +142,13 @@
 .adventureFour .photoWindow img { object-position: center; }
 .passportSticker { display: inline-block; margin-top: 30px; padding: 8px 12px; color: var(--paper); background: var(--red); border: 2px dashed var(--paper); outline: 2px solid var(--red); font-size: .65rem; font-weight: 900; letter-spacing: .13em; transform: rotate(-3deg); }
 
-.eraNow { display: grid; grid-template-columns: .62fr 1.38fr; gap: 60px; align-items: center; min-height: 1060px; padding: 130px clamp(35px,7vw,88px) 120px; background: linear-gradient(90deg,transparent 47px,rgba(201,31,44,.1) 48px,transparent 49px),repeating-linear-gradient(0deg,transparent 0 31px,rgba(24,19,19,.045) 32px),var(--paper-deep); }
-.nowCollage { position: relative; min-height: 870px; }
+.eraNow { display: grid; grid-template-columns: .62fr 1.38fr; gap: 60px; align-items: center; min-height: 1060px; padding: 130px clamp(35px,7vw,88px) 255px; background: linear-gradient(90deg,transparent 47px,rgba(201,31,44,.1) 48px,transparent 49px),repeating-linear-gradient(0deg,transparent 0 31px,rgba(24,19,19,.045) 32px),var(--paper-deep); }
+.nowCollage { position: relative; min-height: 1000px; }
 .nowOne { top: 25px; left: 0; width: 61%; height: 490px; transform: rotate(-3deg); }
 .nowTwo { top: 0; right: 0; width: 42%; height: 395px; transform: rotate(4deg); }
 .nowThree { right: 4%; bottom: 20px; z-index: 6; width: 42%; height: 425px; transform: rotate(-3deg); }
 .nowFour { bottom: 0; left: 2%; z-index: 5; width: 55%; height: 410px; transform: rotate(3deg); }
-.nowLamby { right: -30px; bottom: -18px; width: 150px; transform: rotate(7deg); }
+.nowLamby { right: 0; bottom: -180px; width: 150px; transform: rotate(7deg); }
 
 .closing { position: relative; min-height: 590px; display: grid; place-items: center; padding: 120px 23%; color: var(--paper); background: var(--ink); text-align: center; }
 .closing > div:not(.closingWashi) { position: relative; z-index: 4; }
@@ -166,7 +166,7 @@
   .siteHeader { align-items: flex-start; }
   .nav { flex-wrap: wrap; justify-content: flex-end; max-width: 520px; }
   .hero { gap: 35px; padding-right: 45px; padding-left: 45px; }
-  .heroNow { right: 0; }
+  .closingLamby { left: 2%; width: 17%; }
   .eraEarly,.eraPromise { gap: 35px; }
   .eraHome,.eraAdventure { grid-template-columns: 1.2fr .8fr; gap: 35px; }
   .eraNow { grid-template-columns: .72fr 1.28fr; gap: 30px; }
@@ -176,17 +176,11 @@
   .page { width: min(100% - 20px,680px); }
   .siteHeader { display: block; padding: 16px 2px 14px; }
   .brand img { width: 52px; height: 52px; }
-  .nav { display: grid; grid-template-columns: repeat(5,max-content); gap: 20px; max-width: none; margin-top: 13px; padding-bottom: 5px; overflow-x: auto; }
+  .nav { flex-wrap: wrap; justify-content: flex-start; gap: 6px 16px; max-width: none; margin-top: 13px; padding-bottom: 5px; }
   .nav a { font-size: .62rem; }
 
   .hero { grid-template-columns: 1fr; gap: 50px; min-height: auto; padding: 70px 18px 95px; }
   .hero h1 { font-size: clamp(4.4rem,20vw,6.3rem); }
-  .heroAlbum { min-height: min(145vw,690px); }
-  .heroEarly { top: 60px; width: 59%; height: 65%; }
-  .heroNow { width: 58%; height: 72%; }
-  .firstDateStamp { bottom: 0; left: 27%; }
-  .heroDoodle { right: auto; bottom: 96px; left: 0; font-size: 1.1rem; }
-  .heroLamby { right: -15px; width: 125px; }
 
   .calendarIntro { grid-template-columns: 1fr; gap: 45px; padding: 85px 18px 95px; }
   .calendarCopy h2,.eraCopy h2,.closing h2 { font-size: clamp(3.5rem,16vw,5.4rem); }
@@ -200,45 +194,92 @@
   .eraEarly,.eraHome,.eraPromise,.eraAdventure,.eraNow { grid-template-columns: 1fr; gap: 45px; padding: 105px 18px 80px; }
   .eraEarly .eraCopy,.eraPromise .eraCopy { order: 1; }
   .eraEarly .earlyCollage,.eraPromise .promiseCollage { order: 2; }
-  .earlyCollage { min-height: min(150vw,710px); }
-  .earlyOne { width: 61%; height: 70%; }
-  .earlyTwo { width: 58%; height: 68%; }
 
   .eraHome .homeCollage,.eraAdventure .adventureCollage { order: 2; }
   .eraHome .eraCopy,.eraAdventure .eraCopy { order: 1; }
-  .homeCollage { min-height: min(172vw,790px); }
-  .homeOne { width: 48%; height: 44%; }
-  .homeTwo { width: 61%; height: 55%; }
-  .homeThree { width: 66%; height: 50%; }
 
-  .promiseCollage { min-height: min(150vw,710px); }
-  .promiseOne { width: 54%; height: 77%; }
-  .promiseTwo { width: 63%; height: 56%; }
-  .ringSticker { width: 88px; height: 88px; }
-  .ringGlyph { margin-top: -11px; font-size: 2.7rem; }
-  .ringSticker small { bottom: 9px; font-size: .8rem; }
   .memoryRibbon { justify-content: flex-start; }
 
-  .adventureCollage { min-height: min(190vw,880px); }
-  .adventureOne { width: 65%; height: 48%; }
-  .adventureTwo { width: 48%; height: 43%; }
-  .adventureThree { left: 1%; width: 61%; height: 43%; }
-  .adventureFour { width: 48%; height: 47%; }
 
   .eraNow .eraCopy { order: 1; }
   .eraNow .nowCollage { order: 2; }
-  .nowCollage { min-height: min(205vw,950px); }
-  .nowOne { width: 66%; height: 52%; }
-  .nowTwo { width: 47%; height: 44%; }
-  .nowThree { width: 47%; height: 47%; }
-  .nowFour { width: 62%; height: 45%; }
-  .nowLamby { right: -10px; width: 125px; }
 
   .closing { min-height: 620px; padding: 95px 18px 175px; }
   .closingLamby { left: 1%; bottom: 15px; width: 145px; }
   .doubleHappiness { right: 8%; bottom: 35px; font-size: 4.5rem; }
   .footer { grid-template-columns: 1fr; text-align: center; }
   .footer a:last-child { text-align: center; }
+}
+
+@media (max-width: 1020px) {
+  .heroAlbum,.earlyCollage,.homeCollage,.promiseCollage,.adventureCollage,.nowCollage {
+    display: grid;
+    grid-template-columns: repeat(2,minmax(0,1fr));
+    gap: 36px;
+    align-items: start;
+    min-height: 0;
+    padding: 18px 4px 8px;
+  }
+
+  .heroAlbum .photo,.earlyCollage .photo,.homeCollage .photo,.promiseCollage .photo,.adventureCollage .photo,.nowCollage .photo {
+    position: relative;
+    inset: auto;
+    z-index: 1;
+    width: 100%;
+    height: auto;
+    padding: 7px 7px 12px;
+  }
+
+  .photoWindow { height: auto; aspect-ratio: 4/5; }
+  .photo figcaption {
+    position: static;
+    min-height: 2.3em;
+    margin-top: 12px;
+    padding-inline: 4px;
+    font-size: 1rem;
+    line-height: 1.15;
+  }
+  .photoTape { width: min(122px,70%); }
+  .heroEarly { grid-area: 1/1; }
+  .heroNow { grid-area: 1/2; }
+  .firstDateStamp {
+    position: relative;
+    inset: auto;
+    grid-area: 2/1;
+    align-self: center;
+    justify-self: center;
+  }
+  .heroLamby {
+    position: relative;
+    inset: auto;
+    grid-area: 2/2;
+    justify-self: center;
+    width: min(140px,100%);
+  }
+  .heroDoodle {
+    position: relative;
+    inset: auto;
+    grid-area: 3/1/4/-1;
+    justify-self: center;
+    font-size: 1.35rem;
+    margin-top: -12px;
+  }
+  .filmStrip { top: 0; right: 8%; width: min(145px,36%); }
+  .homeThree { grid-column: 1/-1; justify-self: center; }
+  .homeCollage .homeThree { width: min(76%,420px); }
+  .homeThree .photoWindow,.adventureThree .photoWindow { aspect-ratio: 4/3; }
+  .ringSticker { top: 4px; right: -4px; width: 76px; height: 76px; }
+  .ringGlyph { margin-top: -10px; font-size: 2.2rem; }
+  .ringSticker small { bottom: 7px; font-size: .75rem; }
+  .nowLamby {
+    position: relative;
+    inset: auto;
+    grid-column: 1/-1;
+    justify-self: end;
+    width: 125px;
+    margin: 0 8px;
+  }
+  .eraNow { padding-bottom: 95px; }
 }
 
 @media (prefers-reduced-motion: reduce) { .primaryLink { transition: none; } }
