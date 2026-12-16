@@ -7,7 +7,7 @@ import ChristmasBook from "./christmas-book";
 import styles from "./page.module.css";
 
 const title = "Christmas through the years · Shirley + Cris";
-const description = "Our Christmas scrapbook, from the first little red antlers to Santa on the beach. The two of us, the places we've been, and all our little ones.";
+const description = "Our Christmas scrapbook, from Radley’s little red antlers to December sunshine at Crystal Cove. The two of us, the places we've been, and all our little ones.";
 const images = ["https://www.shirleyandcris.com/media/christmas/2024-201-large.webp"];
 
 export const metadata: Metadata = {

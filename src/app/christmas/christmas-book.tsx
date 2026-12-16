@@ -194,18 +194,6 @@ export default function ChristmasBook({ film }: { film?: OrnamentFilm }) {
             width={760} height={760} alt="Lamby wearing a Santa hat and hugging a candy cane" loading="eager" />
         </div>
       </section>
-      {film && (
-        <section id="ornaments" className={styles.film} aria-labelledby="ornaments-title">
-          <h2 id="ornaments-title">The stories on our tree</h2>
-          <div className={styles.filmFrame}>
-            <span className={styles.tape} aria-hidden="true" />
-            <video controls playsInline preload="metadata" poster={film.poster} aria-labelledby="ornaments-title">
-              <source src={film.src} type="video/mp4" />
-            </video>
-          </div>
-          <a href={film.src}>Open the film ↗</a>
-        </section>
-      )}
       <div className={styles.album}>
         <YearIndex />
         <div className={styles.margin} ref={greens} aria-hidden="true" />
@@ -220,6 +208,18 @@ export default function ChristmasBook({ film }: { film?: OrnamentFilm }) {
                 {row.map(photo => print(photo))}
               </div>
             ))}
+            {year === 2026 && film && (
+              <section id="ornaments" className={styles.film} aria-labelledby="ornaments-title">
+                <h3 id="ornaments-title">The stories on our tree</h3>
+                <div className={styles.filmFrame}>
+                  <span className={styles.tape} aria-hidden="true" />
+                  <video controls playsInline preload="metadata" poster={film.poster} aria-labelledby="ornaments-title">
+                    <source src={film.src} type="video/mp4" />
+                  </video>
+                </div>
+                <a href={film.src}>Open the film ↗</a>
+              </section>
+            )}
           </section>
         ))}
       </div>
