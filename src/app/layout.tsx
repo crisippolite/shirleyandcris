@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Caveat, Noto_Sans, Playfair_Display } from "next/font/google";
+import ReadingPosition from "./reading-position";
 import "./globals.css";
 
 const editorial = Playfair_Display({
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="en">
       <body className={`${editorial.variable} ${journal.variable} ${utility.variable}`}>
+        <ReadingPosition />
         {children}
       </body>
     </html>

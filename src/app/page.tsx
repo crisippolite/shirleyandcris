@@ -344,7 +344,8 @@ export default function HomePage() {
             <Image
               src="/media/photos/machu-picchu.jpg"
               alt="Shirley and Cris together at Machu Picchu"
-              fill
+              width={1600}
+              height={1200}
               sizes="(max-width: 760px) 76vw, 28vw"
             />
             <figcaption>adventures, always</figcaption>
@@ -353,7 +354,8 @@ export default function HomePage() {
             <Image
               src="/media/photos/through-years-portrait.jpg"
               alt="Shirley and Cris smiling together through the years"
-              fill
+              width={1600}
+              height={1067}
               sizes="(max-width: 760px) 62vw, 25vw"
             />
             <figcaption>still my favorite face</figcaption>
@@ -362,7 +364,8 @@ export default function HomePage() {
             <Image
               src="/media/photos/wedding-laugh.png"
               alt="Shirley and Cris laughing together on their wedding day"
-              fill
+              width={640}
+              height={428}
               sizes="(max-width: 760px) 54vw, 20vw"
             />
           </figure>

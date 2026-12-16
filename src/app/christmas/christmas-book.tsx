@@ -100,7 +100,12 @@ function YearIndex() {
   useEffect(() => {
     const nav = rail.current!;
     const selected = nav.querySelector<HTMLElement>('[aria-current="location"]')!;
-    nav.scrollLeft = selected.offsetLeft - (nav.clientWidth - selected.offsetWidth) / 2;
+    const centerYear = () => {
+      nav.scrollLeft = selected.offsetLeft - (nav.clientWidth - selected.offsetWidth) / 2;
+    };
+    const observer = new ResizeObserver(centerYear);
+    observer.observe(nav);
+    return () => observer.disconnect();
   }, [active]);
 
   return (

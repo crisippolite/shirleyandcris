@@ -186,6 +186,7 @@
   text-align: center;
 }
 
+.heroPhoto figcaption { right: 56%; line-height: 1.04; font-size: clamp(1rem, 1.6vw, 1.2rem); }
 .interviewSnapshot figcaption { font-size: 0.94rem; }
 
 .tape { position: absolute; z-index: 7; opacity: 0.92; }
@@ -289,6 +290,10 @@
 
 .speakerShirley { background: var(--red); }
 
+.quoteOne { padding-bottom: 106px; }
+.quoteTwo { padding-bottom: 82px; }
+.quoteFour { padding-bottom: 142px; }
+
 .quoteCard blockquote {
   margin: 0;
   font-family: var(--font-editorial), serif;
@@ -312,7 +317,7 @@
 .checklist { position: absolute; right: 35px; bottom: 24px; display: grid; gap: 4px; color: rgba(24,19,19,0.55); font-family: var(--font-journal), cursive; font-size: 1rem; transform: rotate(-2deg); }
 .marginNote { position: absolute; right: 32px; bottom: 27px; margin: 0; color: var(--red-deep); font-family: var(--font-journal), cursive; font-size: 1.18rem; transform: rotate(-4deg); }
 .tinyClock { position: absolute; right: 40px; bottom: 31px; width: 59px; height: 59px; display: grid; place-items: center; color: var(--red-deep); border: 2px solid currentColor; border-radius: 50%; font-family: var(--font-journal), cursive; font-size: 1.1rem; transform: rotate(6deg); }
-.bigScribble { margin: 35px 0 0 85px; color: var(--red-deep); font-family: var(--font-journal), cursive; font-size: 2.2rem; transform: rotate(-7deg); }
+.bigScribble { width: fit-content; margin: 35px 0 0 28px; color: var(--red-deep); font-family: var(--font-journal), cursive; font-size: 2.2rem; transform: rotate(-7deg); }
 .almostLamby { right: -5px; bottom: -7px; width: 140px; transform: rotate(3deg); }
 
 .secondChance {
@@ -429,6 +434,7 @@
   .roseKeepsake { grid-column: 2; justify-items: start; }
   .roseNotes { justify-content: flex-start; }
   .yearPage figure { height: 330px; }
+  .nextLamby { width: 21%; }
 }
 
 @media (max-width: 760px) {
@@ -443,6 +449,7 @@
   .hero h1 { font-size: clamp(4.3rem,19vw,6.4rem); }
   .heroAlbum { min-height: min(125vw,620px); margin-top: 30px; }
   .heroPhoto { inset: 10px 17px 60px 2px; }
+  .heroPhoto figcaption { left: 8px; right: 61%; }
   .interviewSnapshot { right: 0; width: 57%; height: 42%; }
   .heroLamby { right: -18px; width: 120px; }
 
@@ -451,7 +458,8 @@
   .scriptHeading h2, .filmHeading h2, .yearsHeading h2 { font-size: clamp(3.3rem,15vw,5.2rem); }
   .plannerSpread { grid-template-columns: 1fr; gap: 2px; padding: 15px; }
   .plannerSpread::before, .binding { display: none; }
-  .quoteCard { min-height: 440px; padding: 48px 30px; }
+  .quoteCard { min-height: 440px; padding: 48px 30px 98px; }
+  .quoteFour { padding-bottom: 128px; }
   .quoteCard blockquote { font-size: clamp(1.7rem,8vw,2.4rem); }
   .almostLamby { width: 125px; }
 

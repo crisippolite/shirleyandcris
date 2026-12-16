@@ -124,11 +124,13 @@ function MemoryPhoto({ memory, index }: { memory: (typeof memories)[number]; ind
           <Image src={memory.image} alt={memory.alt} fill sizes="(max-width: 760px) 82vw, 30vw" />
         </div>
         <figcaption>
-          <strong>{memory.title}</strong>
-          <span>{memory.note}</span>
+          <div className={styles.memoryCaptionText}>
+            <strong>{memory.title}</strong>
+            <span>{memory.note}</span>
+          </div>
+          <span className={styles.yearSticker}>{memory.year}</span>
         </figcaption>
       </figure>
-      <span className={styles.yearSticker}>{memory.year}</span>
     </li>
   );
 }

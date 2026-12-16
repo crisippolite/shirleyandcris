@@ -170,7 +170,8 @@ export default function WeddingDayPage() {
             <Image
               src="/media/photos/wedding-reveal.png"
               alt="Shirley reacting with joy while getting ready for the wedding"
-              fill
+              width={640}
+              height={428}
               sizes="(max-width: 760px) 74vw, 33vw"
             />
             <figcaption>oh my goodness—it’s today!</figcaption>
@@ -179,8 +180,9 @@ export default function WeddingDayPage() {
             <span className={`${styles.tape} ${styles.pinkTape}`} aria-hidden="true" />
             <Image
               src="/media/photos/wedding-before-ceremony.jpg"
-              alt="Cris with Uncle Ed and family before the ceremony"
-              fill
+              alt="Cris, Uncle Ed and Cole before the ceremony"
+              width={1521}
+              height={1936}
               sizes="(max-width: 760px) 62vw, 26vw"
             />
             <figcaption>Cris, Uncle Ed & Cole · before the vows</figcaption>
@@ -228,7 +230,8 @@ export default function WeddingDayPage() {
             <Image
               src="/media/photos/wedding-lambeau-rings.jpg"
               alt="Lambeau in his wedding tuxedo lying on Shirley’s dress train with the ring pillow secured on his back"
-              fill
+              width={2048}
+              height={1363}
               sizes="(max-width: 760px) 82vw, 43vw"
             />
             <figcaption>rings secured · underbite perfect</figcaption>
@@ -237,7 +240,8 @@ export default function WeddingDayPage() {
             <Image
               src="/media/photos/wedding-rings.png"
               alt="Shirley and Cris’s wedding rings in their box"
-              fill
+              width={640}
+              height={428}
               sizes="(max-width: 760px) 40vw, 17vw"
             />
           </figure>
@@ -298,20 +302,20 @@ export default function WeddingDayPage() {
         <div className={styles.gallery}>
           <figure className={`${styles.galleryPhoto} ${styles.cityPhoto}`}>
             <span className={`${styles.tape} ${styles.galleryTapeOne}`} aria-hidden="true" />
-            <Image src="/media/photos/wedding-city.png" alt="Shirley and Cris standing together near South Second" fill sizes="(max-width: 760px) 88vw, 39vw" />
+            <Image src="/media/photos/wedding-city.png" alt="Shirley and Cris standing together near South Second" width={428} height={640} sizes="(max-width: 760px) 88vw, 39vw" />
             <figcaption>between the ceremony and the party</figcaption>
           </figure>
           <figure className={`${styles.galleryPhoto} ${styles.toastPhoto}`}>
-            <Image src="/media/photos/wedding-toast-kiss.png" alt="Cris kissing Shirley during the wedding reception" fill sizes="(max-width: 760px) 66vw, 27vw" />
+            <Image src="/media/photos/wedding-toast-kiss.png" alt="Cris kissing Shirley during the wedding reception" width={640} height={428} sizes="(max-width: 760px) 66vw, 27vw" />
             <figcaption>one very good toast</figcaption>
           </figure>
           <figure className={`${styles.galleryPhoto} ${styles.laughPhoto}`}>
-            <Image src="/media/photos/wedding-laugh.png" alt="Shirley and Cris laughing together on their wedding day" fill sizes="(max-width: 760px) 64vw, 25vw" />
+            <Image src="/media/photos/wedding-laugh.png" alt="Shirley and Cris laughing together on their wedding day" width={640} height={428} sizes="(max-width: 760px) 64vw, 25vw" />
             <figcaption>this face, forever</figcaption>
           </figure>
           <figure className={`${styles.galleryPhoto} ${styles.caricaturePhoto}`}>
             <span className={`${styles.tape} ${styles.galleryTapeTwo}`} aria-hidden="true" />
-            <Image src="/media/photos/wedding-caricature.png" alt="Shirley and Cris posing beside their wedding caricature" fill sizes="(max-width: 760px) 62vw, 24vw" />
+            <Image src="/media/photos/wedding-caricature.png" alt="Shirley and Cris posing beside their wedding caricature" width={512} height={383} sizes="(max-width: 760px) 62vw, 24vw" />
             <figcaption>plus Lamby, obviously</figcaption>
           </figure>
         </div>
