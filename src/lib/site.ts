@@ -4,6 +4,7 @@ export const publicNavigation = [
   { label: "Wedding Day", href: "/wedding-day" },
   { label: "Through the Years", href: "/through-the-years" },
   { label: "Ten Years", href: "/ten-years" },
+  { label: "Christmas", href: "/christmas" },
 ] as const;
 
 export const storyMilestones = [
